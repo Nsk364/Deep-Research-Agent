@@ -1,0 +1,165 @@
+2025-09-21 15:13:54,044 - src.embedding_generator - INFO - Loading model: all-MiniLM-L6-v2
+2025-09-21 15:13:54,045 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-21 15:13:54,045 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-21 15:13:58,511 - src.embedding_generator - INFO - Model loaded successfully. Embedding dimension: 384
+2025-09-21 15:13:58,520 - src.embedding_generator - INFO - Loaded 44 cached embeddings
+2025-09-21 15:13:58,520 - src.embedding_generator - INFO - Loading model: all-MiniLM-L6-v2
+2025-09-21 15:13:58,521 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-21 15:13:58,522 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-21 15:14:02,429 - src.embedding_generator - INFO - Model loaded successfully. Embedding dimension: 384
+2025-09-21 15:14:02,430 - src.embedding_generator - INFO - Loaded 44 cached embeddings
+2025-09-21 15:14:02,430 - __main__ - INFO - Starting document ingestion pipeline
+2025-09-21 15:14:02,431 - __main__ - INFO - Data path: deep_researcher\data
+2025-09-21 15:14:02,431 - __main__ - INFO - Output path: storage
+2025-09-21 15:14:02,431 - __main__ - INFO - Model: all-MiniLM-L6-v2
+2025-09-21 15:14:02,431 - __main__ - INFO - Step 1: Loading documents...
+2025-09-21 15:14:02,432 - src.document_loader - INFO - Loading documents from: deep_researcher\data
+2025-09-21 15:14:02,433 - src.document_loader - INFO - Loaded: blockchain_technology.txt
+2025-09-21 15:14:02,434 - src.document_loader - INFO - Loaded: business_strategy_report.txt
+2025-09-21 15:14:02,435 - src.document_loader - INFO - Loaded: climate_research_paper.md
+2025-09-21 15:14:02,437 - src.document_loader - INFO - Loaded: cybersecurity_guide.txt
+2025-09-21 15:14:02,463 - src.document_loader - INFO - Loaded: data_science_methods.pdf
+2025-09-21 15:14:02,464 - src.document_loader - INFO - Loaded: historical_narrative.md
+2025-09-21 15:14:02,465 - src.document_loader - INFO - Loaded: machine_learning.md
+2025-09-21 15:14:02,465 - src.document_loader - INFO - Loaded: medical_case_study.txt
+2025-09-21 15:14:02,466 - src.document_loader - INFO - Loaded: mental_health_wellness.md
+2025-09-21 15:14:02,471 - src.document_loader - INFO - Loaded: quantum_computing.pdf
+2025-09-21 15:14:02,472 - src.document_loader - INFO - Loaded: sample_document_1.txt
+2025-09-21 15:14:02,472 - src.document_loader - INFO - Loaded: sample_document_2.md
+2025-09-21 15:14:02,473 - src.document_loader - INFO - Loaded: sample_document_3.txt
+2025-09-21 15:14:02,474 - src.document_loader - INFO - Loaded: sustainable_agriculture.md
+2025-09-21 15:14:02,474 - src.document_loader - INFO - Successfully loaded 14 documents
+2025-09-21 15:14:02,474 - __main__ - INFO - Loaded 14 documents
+2025-09-21 15:14:02,474 - __main__ - INFO - Step 2: Chunking documents...
+2025-09-21 15:14:02,475 - src.text_chunker - INFO - Created 14 chunks for document 298ac964e8d8d98109ad90f24b909341
+2025-09-21 15:14:02,476 - src.text_chunker - INFO - Created 28 chunks for document cb35484ca9e0236a865097d984b39c19
+2025-09-21 15:14:02,476 - src.text_chunker - INFO - Created 19 chunks for document 1beb9c5d2862fa970ebad093c51234c3
+2025-09-21 15:14:02,477 - src.text_chunker - INFO - Created 10 chunks for document 9362fb65e6082eafd710541bb1e6dc96
+2025-09-21 15:14:02,477 - src.text_chunker - INFO - Created 3 chunks for document 3600c12fb0ed5e70c939ba2a559d6036
+2025-09-21 15:14:02,478 - src.text_chunker - INFO - Created 26 chunks for document 5811b6548837aed46ceec612e244c05b
+2025-09-21 15:14:02,478 - src.text_chunker - INFO - Created 8 chunks for document 68e52fb950b48a9eb8bc883abb177e0d
+2025-09-21 15:14:02,479 - src.text_chunker - INFO - Created 27 chunks for document 9c981874c1bb9d86f25ce2f0bbca1a72
+2025-09-21 15:14:02,479 - src.text_chunker - INFO - Created 21 chunks for document e57c29df6e335e3eb3de226743c4387d
+2025-09-21 15:14:02,480 - src.text_chunker - INFO - Created 8 chunks for document 158f57dfd12cd53324f69669d47ce620
+2025-09-21 15:14:02,480 - src.text_chunker - INFO - Created 5 chunks for document 299dfa84bf25533da535a3cc09c28c46
+2025-09-21 15:14:02,480 - src.text_chunker - INFO - Created 7 chunks for document f4fd5c37d842da357fdbc0dde74a4b07
+2025-09-21 15:14:02,481 - src.text_chunker - INFO - Created 7 chunks for document 359c4b5fcd924b15c73405c913362a0d
+2025-09-21 15:14:02,481 - src.text_chunker - INFO - Created 16 chunks for document 7c4e1ad0dad8c96ed301432a80bfbfab
+2025-09-21 15:14:02,482 - __main__ - INFO - Created 199 text chunks
+2025-09-21 15:14:02,482 - __main__ - INFO - Step 3: Generating embeddings...
+2025-09-21 15:14:02,482 - src.embedding_generator - INFO - Generating embeddings for 199 chunks
+2025-09-21 15:14:04,247 - src.embedding_generator - INFO - Successfully generated embeddings for 199 chunks
+2025-09-21 15:14:04,247 - __main__ - INFO - Step 4: Saving processed data...
+2025-09-21 15:14:04,253 - __main__ - INFO - Saved metadata for 14 documents and 199 chunks
+2025-09-21 15:14:04,253 - __main__ - INFO - Ingestion pipeline completed successfully
+2025-09-21 15:14:04,253 - __main__ - INFO - Processing time: 1.82 seconds
+2025-09-21 15:21:34,207 - src.embedding_generator - INFO - Loading model: all-MiniLM-L6-v2
+2025-09-21 15:21:34,208 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-21 15:21:34,208 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-21 15:21:39,302 - src.embedding_generator - INFO - Model loaded successfully. Embedding dimension: 384
+2025-09-21 15:21:39,314 - src.embedding_generator - INFO - Loaded 245 cached embeddings
+2025-09-21 15:21:39,314 - src.embedding_generator - INFO - Loading model: all-MiniLM-L6-v2
+2025-09-21 15:21:39,315 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-21 15:21:39,315 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-21 15:21:43,716 - src.embedding_generator - INFO - Model loaded successfully. Embedding dimension: 384
+2025-09-21 15:21:43,717 - src.embedding_generator - INFO - Loaded 245 cached embeddings
+2025-09-21 15:21:43,717 - __main__ - INFO - Starting document ingestion pipeline
+2025-09-21 15:21:43,717 - __main__ - INFO - Data path: deep_researcher\data
+2025-09-21 15:21:43,717 - __main__ - INFO - Output path: storage
+2025-09-21 15:21:43,718 - __main__ - INFO - Model: all-MiniLM-L6-v2
+2025-09-21 15:21:43,718 - __main__ - INFO - Step 1: Loading documents...
+2025-09-21 15:21:43,718 - src.document_loader - INFO - Loading documents from: deep_researcher\data
+2025-09-21 15:21:43,719 - src.document_loader - INFO - Loaded: blockchain_technology.txt
+2025-09-21 15:21:43,719 - src.document_loader - INFO - Loaded: business_strategy_report.txt
+2025-09-21 15:21:43,720 - src.document_loader - INFO - Loaded: climate_research_paper.md
+2025-09-21 15:21:43,722 - src.document_loader - INFO - Loaded: cybersecurity_guide.txt
+2025-09-21 15:21:43,745 - src.document_loader - INFO - Loaded: data_science_methods.pdf
+2025-09-21 15:21:43,746 - src.document_loader - INFO - Loaded: historical_narrative.md
+2025-09-21 15:21:43,746 - src.document_loader - INFO - Loaded: machine_learning.md
+2025-09-21 15:21:43,747 - src.document_loader - INFO - Loaded: medical_case_study.txt
+2025-09-21 15:21:43,747 - src.document_loader - INFO - Loaded: mental_health_wellness.md
+2025-09-21 15:21:43,752 - src.document_loader - INFO - Loaded: quantum_computing.pdf
+2025-09-21 15:21:43,752 - src.document_loader - INFO - Loaded: sample_document_1.txt
+2025-09-21 15:21:43,753 - src.document_loader - INFO - Loaded: sample_document_2.md
+2025-09-21 15:21:43,754 - src.document_loader - INFO - Loaded: sample_document_3.txt
+2025-09-21 15:21:43,754 - src.document_loader - INFO - Loaded: sustainable_agriculture.md
+2025-09-21 15:21:43,754 - src.document_loader - INFO - Successfully loaded 14 documents
+2025-09-21 15:21:43,754 - __main__ - INFO - Loaded 14 documents
+2025-09-21 15:21:43,755 - __main__ - INFO - Step 2: Chunking documents...
+2025-09-21 15:21:43,755 - src.text_chunker - INFO - Created 14 chunks for document 298ac964e8d8d98109ad90f24b909341
+2025-09-21 15:21:43,756 - src.text_chunker - INFO - Created 28 chunks for document cb35484ca9e0236a865097d984b39c19
+2025-09-21 15:21:43,757 - src.text_chunker - INFO - Created 19 chunks for document 1beb9c5d2862fa970ebad093c51234c3
+2025-09-21 15:21:43,757 - src.text_chunker - INFO - Created 10 chunks for document 9362fb65e6082eafd710541bb1e6dc96
+2025-09-21 15:21:43,757 - src.text_chunker - INFO - Created 3 chunks for document 3600c12fb0ed5e70c939ba2a559d6036
+2025-09-21 15:21:43,758 - src.text_chunker - INFO - Created 26 chunks for document 5811b6548837aed46ceec612e244c05b
+2025-09-21 15:21:43,759 - src.text_chunker - INFO - Created 8 chunks for document 68e52fb950b48a9eb8bc883abb177e0d
+2025-09-21 15:21:43,759 - src.text_chunker - INFO - Created 27 chunks for document 9c981874c1bb9d86f25ce2f0bbca1a72
+2025-09-21 15:21:43,760 - src.text_chunker - INFO - Created 21 chunks for document e57c29df6e335e3eb3de226743c4387d
+2025-09-21 15:21:43,761 - src.text_chunker - INFO - Created 8 chunks for document 158f57dfd12cd53324f69669d47ce620
+2025-09-21 15:21:43,761 - src.text_chunker - INFO - Created 5 chunks for document 299dfa84bf25533da535a3cc09c28c46
+2025-09-21 15:21:43,761 - src.text_chunker - INFO - Created 7 chunks for document f4fd5c37d842da357fdbc0dde74a4b07
+2025-09-21 15:21:43,761 - src.text_chunker - INFO - Created 7 chunks for document 359c4b5fcd924b15c73405c913362a0d
+2025-09-21 15:21:43,762 - src.text_chunker - INFO - Created 16 chunks for document 7c4e1ad0dad8c96ed301432a80bfbfab
+2025-09-21 15:21:43,762 - __main__ - INFO - Created 199 text chunks
+2025-09-21 15:21:43,762 - __main__ - INFO - Step 3: Generating embeddings...
+2025-09-21 15:21:43,762 - src.embedding_generator - INFO - Generating embeddings for 199 chunks
+2025-09-21 15:21:43,764 - src.embedding_generator - INFO - Successfully generated embeddings for 199 chunks
+2025-09-21 15:21:43,764 - __main__ - INFO - Step 4: Saving processed data...
+2025-09-21 15:21:43,772 - __main__ - INFO - Saved metadata for 14 documents and 199 chunks
+2025-09-21 15:21:43,773 - __main__ - INFO - Ingestion pipeline completed successfully
+2025-09-21 15:21:43,773 - __main__ - INFO - Processing time: 0.06 seconds
+2025-09-21 15:22:47,766 - src.embedding_generator - INFO - Loading model: all-MiniLM-L6-v2
+2025-09-21 15:22:47,767 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-21 15:22:47,768 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-21 15:22:52,402 - src.embedding_generator - INFO - Model loaded successfully. Embedding dimension: 384
+2025-09-21 15:22:52,415 - src.embedding_generator - INFO - Loaded 245 cached embeddings
+2025-09-21 15:22:52,415 - src.embedding_generator - INFO - Loading model: all-MiniLM-L6-v2
+2025-09-21 15:22:52,416 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-21 15:22:52,417 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-21 15:22:56,869 - src.embedding_generator - INFO - Model loaded successfully. Embedding dimension: 384
+2025-09-21 15:22:56,870 - src.embedding_generator - INFO - Loaded 245 cached embeddings
+2025-09-21 15:22:56,877 - __main__ - INFO - Starting document ingestion pipeline
+2025-09-21 15:22:56,877 - __main__ - INFO - Data path: deep_researcher\data
+2025-09-21 15:22:56,878 - __main__ - INFO - Output path: storage
+2025-09-21 15:22:56,878 - __main__ - INFO - Model: all-MiniLM-L6-v2
+2025-09-21 15:22:56,879 - __main__ - INFO - Step 1: Loading documents...
+2025-09-21 15:22:56,879 - src.document_loader - INFO - Loading documents from: deep_researcher\data
+2025-09-21 15:22:56,896 - src.document_loader - INFO - Loaded: blockchain_technology.txt
+2025-09-21 15:22:56,897 - src.document_loader - INFO - Loaded: business_strategy_report.txt
+2025-09-21 15:22:56,898 - src.document_loader - INFO - Loaded: climate_research_paper.md
+2025-09-21 15:22:56,900 - src.document_loader - INFO - Loaded: cybersecurity_guide.txt
+2025-09-21 15:22:56,920 - src.document_loader - INFO - Loaded: data_science_methods.pdf
+2025-09-21 15:22:56,930 - src.document_loader - INFO - Loaded: historical_narrative.md
+2025-09-21 15:22:56,931 - src.document_loader - INFO - Loaded: machine_learning.md
+2025-09-21 15:22:56,932 - src.document_loader - INFO - Loaded: medical_case_study.txt
+2025-09-21 15:22:56,934 - src.document_loader - INFO - Loaded: mental_health_wellness.md
+2025-09-21 15:22:56,945 - src.document_loader - INFO - Loaded: quantum_computing.pdf
+2025-09-21 15:22:56,950 - src.document_loader - INFO - Loaded: sample_document_1.txt
+2025-09-21 15:22:56,958 - src.document_loader - INFO - Loaded: sample_document_2.md
+2025-09-21 15:22:56,960 - src.document_loader - INFO - Loaded: sample_document_3.txt
+2025-09-21 15:22:56,961 - src.document_loader - INFO - Loaded: sustainable_agriculture.md
+2025-09-21 15:22:56,963 - src.document_loader - INFO - Successfully loaded 14 documents
+2025-09-21 15:22:56,964 - __main__ - INFO - Loaded 14 documents
+2025-09-21 15:22:56,964 - __main__ - INFO - Step 2: Chunking documents...
+2025-09-21 15:22:56,965 - src.text_chunker - INFO - Created 14 chunks for document 298ac964e8d8d98109ad90f24b909341
+2025-09-21 15:22:56,967 - src.text_chunker - INFO - Created 28 chunks for document cb35484ca9e0236a865097d984b39c19
+2025-09-21 15:22:56,968 - src.text_chunker - INFO - Created 19 chunks for document 1beb9c5d2862fa970ebad093c51234c3
+2025-09-21 15:22:56,969 - src.text_chunker - INFO - Created 10 chunks for document 9362fb65e6082eafd710541bb1e6dc96
+2025-09-21 15:22:56,969 - src.text_chunker - INFO - Created 3 chunks for document 3600c12fb0ed5e70c939ba2a559d6036
+2025-09-21 15:22:56,971 - src.text_chunker - INFO - Created 26 chunks for document 5811b6548837aed46ceec612e244c05b
+2025-09-21 15:22:56,971 - src.text_chunker - INFO - Created 8 chunks for document 68e52fb950b48a9eb8bc883abb177e0d
+2025-09-21 15:22:56,973 - src.text_chunker - INFO - Created 27 chunks for document 9c981874c1bb9d86f25ce2f0bbca1a72
+2025-09-21 15:22:56,974 - src.text_chunker - INFO - Created 21 chunks for document e57c29df6e335e3eb3de226743c4387d
+2025-09-21 15:22:56,975 - src.text_chunker - INFO - Created 8 chunks for document 158f57dfd12cd53324f69669d47ce620
+2025-09-21 15:22:56,976 - src.text_chunker - INFO - Created 5 chunks for document 299dfa84bf25533da535a3cc09c28c46
+2025-09-21 15:22:56,976 - src.text_chunker - INFO - Created 7 chunks for document f4fd5c37d842da357fdbc0dde74a4b07
+2025-09-21 15:22:56,977 - src.text_chunker - INFO - Created 7 chunks for document 359c4b5fcd924b15c73405c913362a0d
+2025-09-21 15:22:56,978 - src.text_chunker - INFO - Created 16 chunks for document 7c4e1ad0dad8c96ed301432a80bfbfab
+2025-09-21 15:22:56,978 - __main__ - INFO - Created 199 text chunks
+2025-09-21 15:22:56,978 - __main__ - INFO - Step 3: Generating embeddings...
+2025-09-21 15:22:56,978 - src.embedding_generator - INFO - Generating embeddings for 199 chunks
+2025-09-21 15:22:56,982 - src.embedding_generator - INFO - Successfully generated embeddings for 199 chunks
+2025-09-21 15:22:56,983 - __main__ - INFO - Step 4: Saving processed data...
+2025-09-21 15:22:56,995 - __main__ - INFO - Saved metadata for 14 documents and 199 chunks
+2025-09-21 15:22:56,995 - __main__ - INFO - Ingestion pipeline completed successfully
+2025-09-21 15:22:56,995 - __main__ - INFO - Processing time: 0.12 seconds

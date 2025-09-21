@@ -1,0 +1,35 @@
+# Core dependencies for Deep Researcher Agent
+torch>=2.0.0
+transformers>=4.30.0
+sentence-transformers>=2.2.0
+faiss-cpu>=1.7.4
+numpy>=1.24.0
+pandas>=2.0.0
+
+# TensorFlow compatibility fix
+tf-keras>=2.15.0
+tensorflow>=2.15.0
+
+# Document processing
+PyPDF2>=3.0.0
+PyMuPDF>=1.23.0
+python-docx>=0.8.11
+markdown>=3.4.0
+
+# CLI and utilities
+tqdm>=4.65.0
+click>=8.1.0
+colorama>=0.4.6
+
+# Export functionality
+reportlab>=4.0.0
+fpdf2>=2.7.0
+
+# Additional features
+Pillow>=10.0.0
+
+# Development and testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+black>=23.0.0
+flake8>=6.0.0

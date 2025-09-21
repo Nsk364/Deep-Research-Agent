@@ -1,0 +1,144 @@
+2025-09-21 00:00:04,397 - src.embedding_generator - INFO - Loading model: all-MiniLM-L6-v2
+2025-09-21 00:00:04,399 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-21 00:00:04,399 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-21 00:00:08,761 - huggingface_hub.file_download - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-09-21 00:00:25,931 - src.embedding_generator - INFO - Model loaded successfully. Embedding dimension: 384
+2025-09-21 00:00:25,931 - __main__ - INFO - Starting document ingestion pipeline
+2025-09-21 00:00:25,931 - __main__ - INFO - Data path: data
+2025-09-21 00:00:25,931 - __main__ - INFO - Output path: storage
+2025-09-21 00:00:25,932 - __main__ - INFO - Model: all-MiniLM-L6-v2
+2025-09-21 00:00:25,932 - __main__ - INFO - Step 1: Loading documents...
+2025-09-21 00:00:25,932 - src.document_loader - INFO - Loading documents from: data
+2025-09-21 00:00:25,932 - src.document_loader - INFO - Successfully loaded 0 documents
+2025-09-21 00:00:25,932 - __main__ - ERROR - No documents found to process
+2025-09-21 00:02:40,755 - src.embedding_generator - INFO - Loading model: all-MiniLM-L6-v2
+2025-09-21 00:02:40,756 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-21 00:02:40,756 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-21 00:02:44,728 - src.embedding_generator - INFO - Model loaded successfully. Embedding dimension: 384
+2025-09-21 00:02:44,728 - __main__ - INFO - Starting document ingestion pipeline
+2025-09-21 00:02:44,728 - __main__ - INFO - Data path: data
+2025-09-21 00:02:44,728 - __main__ - INFO - Output path: storage
+2025-09-21 00:02:44,728 - __main__ - INFO - Model: all-MiniLM-L6-v2
+2025-09-21 00:02:44,729 - __main__ - INFO - Step 1: Loading documents...
+2025-09-21 00:02:44,729 - src.document_loader - INFO - Loading documents from: data
+2025-09-21 00:02:44,729 - src.document_loader - INFO - Loaded: sample_document_1.txt
+2025-09-21 00:02:44,730 - src.document_loader - INFO - Loaded: sample_document_2.md
+2025-09-21 00:02:44,730 - src.document_loader - INFO - Loaded: sample_document_3.txt
+2025-09-21 00:02:44,730 - src.document_loader - INFO - Successfully loaded 3 documents
+2025-09-21 00:02:44,730 - __main__ - INFO - Loaded 3 documents
+2025-09-21 00:02:44,730 - __main__ - INFO - Step 2: Chunking documents...
+2025-09-21 00:02:44,731 - src.text_chunker - INFO - Created 1 chunks for document 34b6e3e1dedb8675833acf9ea9105491
+2025-09-21 00:02:44,731 - src.text_chunker - INFO - Created 1 chunks for document ed2a57ef918046e5ca9343d754019450
+2025-09-21 00:02:44,731 - src.text_chunker - INFO - Created 1 chunks for document b3866a08fe71ba3f2d7dbc87ec5b6272
+2025-09-21 00:02:44,731 - __main__ - INFO - Created 3 text chunks
+2025-09-21 00:02:44,731 - __main__ - INFO - Step 3: Generating embeddings...
+2025-09-21 00:02:44,731 - src.embedding_generator - INFO - Generating embeddings for 3 chunks
+2025-09-21 00:02:44,872 - src.embedding_generator - INFO - Successfully generated embeddings for 3 chunks
+2025-09-21 00:02:44,872 - __main__ - INFO - Step 4: Saving processed data...
+2025-09-21 00:02:44,873 - root - ERROR - Ingestion failed: Object of type datetime is not JSON serializable
+Traceback (most recent call last):
+  File "C:\Codes\DeepSeekProjects\Codemate_Kiro\deep_researcher\ingestion.py", line 273, in main
+    results = pipeline.run_ingestion()
+  File "C:\Codes\DeepSeekProjects\Codemate_Kiro\deep_researcher\ingestion.py", line 142, in run_ingestion
+    self._save_processed_data(documents, chunks_with_embeddings)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Codes\DeepSeekProjects\Codemate_Kiro\deep_researcher\ingestion.py", line 180, in _save_processed_data
+    json.dump(documents_data, f, indent=2, ensure_ascii=False)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\json\__init__.py", line 179, in dump
+    for chunk in iterable:
+                 ^^^^^^^^
+  File "C:\Program Files\Python313\Lib\json\encoder.py", line 430, in _iterencode
+    yield from _iterencode_list(o, _current_indent_level)
+  File "C:\Program Files\Python313\Lib\json\encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "C:\Program Files\Python313\Lib\json\encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "C:\Program Files\Python313\Lib\json\encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "C:\Program Files\Python313\Lib\json\encoder.py", line 439, in _iterencode
+    o = _default(o)
+  File "C:\Program Files\Python313\Lib\json\encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+                    f'is not JSON serializable')
+TypeError: Object of type datetime is not JSON serializable
+2025-09-21 00:03:08,011 - src.embedding_generator - INFO - Loading model: all-MiniLM-L6-v2
+2025-09-21 00:03:08,012 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-21 00:03:08,012 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-21 00:03:12,971 - src.embedding_generator - INFO - Model loaded successfully. Embedding dimension: 384
+2025-09-21 00:03:12,980 - src.embedding_generator - INFO - Loaded 3 cached embeddings
+2025-09-21 00:03:12,980 - __main__ - INFO - Starting document ingestion pipeline
+2025-09-21 00:03:12,980 - __main__ - INFO - Data path: data
+2025-09-21 00:03:12,980 - __main__ - INFO - Output path: storage
+2025-09-21 00:03:12,981 - __main__ - INFO - Model: all-MiniLM-L6-v2
+2025-09-21 00:03:12,981 - __main__ - INFO - Step 1: Loading documents...
+2025-09-21 00:03:12,981 - src.document_loader - INFO - Loading documents from: data
+2025-09-21 00:03:12,982 - src.document_loader - INFO - Loaded: sample_document_1.txt
+2025-09-21 00:03:12,982 - src.document_loader - INFO - Loaded: sample_document_2.md
+2025-09-21 00:03:12,982 - src.document_loader - INFO - Loaded: sample_document_3.txt
+2025-09-21 00:03:12,983 - src.document_loader - INFO - Successfully loaded 3 documents
+2025-09-21 00:03:12,983 - __main__ - INFO - Loaded 3 documents
+2025-09-21 00:03:12,983 - __main__ - INFO - Step 2: Chunking documents...
+2025-09-21 00:03:12,984 - src.text_chunker - INFO - Created 1 chunks for document 34b6e3e1dedb8675833acf9ea9105491
+2025-09-21 00:03:12,984 - src.text_chunker - INFO - Created 1 chunks for document ed2a57ef918046e5ca9343d754019450
+2025-09-21 00:03:12,984 - src.text_chunker - INFO - Created 1 chunks for document b3866a08fe71ba3f2d7dbc87ec5b6272
+2025-09-21 00:03:12,984 - __main__ - INFO - Created 3 text chunks
+2025-09-21 00:03:12,984 - __main__ - INFO - Step 3: Generating embeddings...
+2025-09-21 00:03:12,984 - src.embedding_generator - INFO - Generating embeddings for 3 chunks
+2025-09-21 00:03:12,985 - src.embedding_generator - INFO - Successfully generated embeddings for 3 chunks
+2025-09-21 00:03:12,986 - __main__ - INFO - Step 4: Saving processed data...
+2025-09-21 00:03:12,986 - root - ERROR - Ingestion failed: Object of type datetime is not JSON serializable
+Traceback (most recent call last):
+  File "C:\Codes\DeepSeekProjects\Codemate_Kiro\deep_researcher\ingestion.py", line 273, in main
+    results = pipeline.run_ingestion()
+  File "C:\Codes\DeepSeekProjects\Codemate_Kiro\deep_researcher\ingestion.py", line 142, in run_ingestion
+    self._save_processed_data(documents, chunks_with_embeddings)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Codes\DeepSeekProjects\Codemate_Kiro\deep_researcher\ingestion.py", line 180, in _save_processed_data
+    json.dump(documents_data, f, indent=2, ensure_ascii=False)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\json\__init__.py", line 179, in dump
+    for chunk in iterable:
+                 ^^^^^^^^
+  File "C:\Program Files\Python313\Lib\json\encoder.py", line 430, in _iterencode
+    yield from _iterencode_list(o, _current_indent_level)
+  File "C:\Program Files\Python313\Lib\json\encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "C:\Program Files\Python313\Lib\json\encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "C:\Program Files\Python313\Lib\json\encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "C:\Program Files\Python313\Lib\json\encoder.py", line 439, in _iterencode
+    o = _default(o)
+  File "C:\Program Files\Python313\Lib\json\encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+                    f'is not JSON serializable')
+TypeError: Object of type datetime is not JSON serializable
+2025-09-21 00:41:29,034 - src.embedding_generator - INFO - Loading model: all-MiniLM-L6-v2
+2025-09-21 00:41:29,035 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-21 00:41:29,035 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-21 00:41:34,712 - src.embedding_generator - INFO - Model loaded successfully. Embedding dimension: 384
+2025-09-21 00:41:34,721 - src.embedding_generator - INFO - Loaded 46 cached embeddings
+2025-09-21 00:41:34,721 - __main__ - INFO - Starting document ingestion pipeline
+2025-09-21 00:41:34,721 - __main__ - INFO - Data path: data
+2025-09-21 00:41:34,722 - __main__ - INFO - Output path: storage
+2025-09-21 00:41:34,722 - __main__ - INFO - Model: all-MiniLM-L6-v2
+2025-09-21 00:41:34,722 - __main__ - INFO - Step 1: Loading documents...
+2025-09-21 00:41:34,722 - src.document_loader - INFO - Loading documents from: data
+2025-09-21 00:41:34,725 - src.document_loader - INFO - Loaded: sample_document_1.txt
+2025-09-21 00:41:34,725 - src.document_loader - INFO - Loaded: sample_document_2.md
+2025-09-21 00:41:34,726 - src.document_loader - INFO - Loaded: sample_document_3.txt
+2025-09-21 00:41:34,727 - src.document_loader - INFO - Successfully loaded 3 documents
+2025-09-21 00:41:34,727 - __main__ - INFO - Loaded 3 documents
+2025-09-21 00:41:34,727 - __main__ - INFO - Step 2: Chunking documents...
+2025-09-21 00:41:34,727 - src.text_chunker - INFO - Created 1 chunks for document 34b6e3e1dedb8675833acf9ea9105491
+2025-09-21 00:41:34,728 - src.text_chunker - INFO - Created 1 chunks for document ed2a57ef918046e5ca9343d754019450
+2025-09-21 00:41:34,728 - src.text_chunker - INFO - Created 1 chunks for document b3866a08fe71ba3f2d7dbc87ec5b6272
+2025-09-21 00:41:34,728 - __main__ - INFO - Created 3 text chunks
+2025-09-21 00:41:34,729 - __main__ - INFO - Step 3: Generating embeddings...
+2025-09-21 00:41:34,729 - src.embedding_generator - INFO - Generating embeddings for 3 chunks
+2025-09-21 00:41:34,730 - src.embedding_generator - INFO - Successfully generated embeddings for 3 chunks
+2025-09-21 00:41:34,730 - __main__ - INFO - Step 4: Saving processed data...
+2025-09-21 00:41:34,731 - __main__ - INFO - Saved metadata for 3 documents and 3 chunks
+2025-09-21 00:41:34,731 - __main__ - INFO - Ingestion pipeline completed successfully
+2025-09-21 00:41:34,731 - __main__ - INFO - Processing time: 0.01 seconds

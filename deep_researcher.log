@@ -1,0 +1,289 @@
+2025-09-21 15:18:38,830 - src.research_agent - INFO - Initializing Deep Researcher Agent...
+2025-09-21 15:18:38,830 - src.research_agent - INFO - Loading query analyzer...
+2025-09-21 15:18:38,830 - src.research_agent - INFO - Loading vector database...
+2025-09-21 15:18:38,831 - src.vector_database - INFO - Created FAISS index: IndexFlatIP with dimension 384
+2025-09-21 15:18:38,831 - src.vector_database - WARNING - Index file not found: storage\vector_index\faiss_index.bin
+2025-09-21 15:18:38,831 - src.research_agent - INFO - Loaded vector index with 0 vectors
+2025-09-21 15:18:38,831 - src.research_agent - INFO - Loading embedding generator...
+2025-09-21 15:18:38,831 - src.embedding_generator - INFO - Loading model: all-MiniLM-L6-v2
+2025-09-21 15:18:38,832 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-21 15:18:38,832 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-21 15:18:45,019 - src.embedding_generator - INFO - Model loaded successfully. Embedding dimension: 384
+2025-09-21 15:18:45,020 - src.embedding_generator - INFO - Loaded 243 cached embeddings
+2025-09-21 15:18:45,020 - src.embedding_generator - INFO - Loading model: all-MiniLM-L6-v2
+2025-09-21 15:18:45,021 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-21 15:18:45,021 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-21 15:18:50,550 - src.embedding_generator - INFO - Model loaded successfully. Embedding dimension: 384
+2025-09-21 15:18:50,550 - src.embedding_generator - INFO - Loaded 243 cached embeddings
+2025-09-21 15:18:50,550 - src.research_agent - INFO - Setting up retrieval engine...
+2025-09-21 15:18:50,550 - src.research_agent - INFO - Setting up multi-step reasoner...
+2025-09-21 15:18:50,550 - src.research_agent - INFO - Setting up response synthesizer...
+2025-09-21 15:18:50,550 - src.research_agent - INFO - Deep Researcher Agent initialized successfully!
+2025-09-21 15:19:31,682 - src.research_agent - INFO - Starting research for query: 'What are the main cybersecurity threats?'
+2025-09-21 15:19:31,683 - src.query_analyzer - INFO - Query analysis: type=simple_factual, complexity=0.20
+2025-09-21 15:19:31,683 - src.research_agent - INFO - Using direct retrieval approach
+2025-09-21 15:19:31,684 - src.vector_database - WARNING - Index is empty, no results to return
+2025-09-21 15:19:31,684 - src.retrieval_engine - INFO - No results found for query
+2025-09-21 15:19:31,684 - src.research_agent - INFO - Research completed in 0.00s with confidence: 0.30
+2025-09-21 15:19:31,685 - src.query_analyzer - INFO - Query analysis: type=simple_factual, complexity=0.20
+2025-09-21 15:19:31,685 - src.query_analyzer - INFO - Query analysis: type=simple_factual, complexity=0.20
+2025-09-21 15:19:46,495 - src.research_agent - INFO - Starting research for query: 'Explain the benefits of renewable energy.'
+2025-09-21 15:19:46,496 - src.query_analyzer - INFO - Query analysis: type=pros_cons, complexity=0.60
+2025-09-21 15:19:46,496 - src.research_agent - INFO - Using direct retrieval approach
+2025-09-21 15:19:46,612 - src.vector_database - WARNING - Index is empty, no results to return
+2025-09-21 15:19:46,612 - src.retrieval_engine - INFO - No results found for query
+2025-09-21 15:19:46,612 - src.research_agent - INFO - Research completed in 0.12s with confidence: 0.30
+2025-09-21 15:19:46,612 - src.query_analyzer - INFO - Query analysis: type=pros_cons, complexity=0.60
+2025-09-21 15:19:46,612 - src.query_analyzer - INFO - Query analysis: type=pros_cons, complexity=0.60
+2025-09-21 15:20:13,942 - src.research_agent - INFO - Starting research for query: 'List the challenges in sustainable agriculture'
+2025-09-21 15:20:13,942 - src.query_analyzer - INFO - Query analysis: type=listing, complexity=0.40
+2025-09-21 15:20:13,942 - src.research_agent - INFO - Using direct retrieval approach
+2025-09-21 15:20:13,956 - src.vector_database - WARNING - Index is empty, no results to return
+2025-09-21 15:20:13,957 - src.retrieval_engine - INFO - No results found for query
+2025-09-21 15:20:13,957 - src.research_agent - INFO - Research completed in 0.02s with confidence: 0.30
+2025-09-21 15:20:13,958 - src.query_analyzer - INFO - Query analysis: type=listing, complexity=0.40
+2025-09-21 15:20:13,958 - src.query_analyzer - INFO - Query analysis: type=listing, complexity=0.40
+2025-09-21 15:20:41,088 - src.research_agent - INFO - Shutting down Research Agent...
+2025-09-21 15:20:41,088 - src.research_agent - INFO - Research Agent shutdown complete
+2025-09-21 15:23:50,025 - src.research_agent - INFO - Initializing Deep Researcher Agent...
+2025-09-21 15:23:50,025 - src.research_agent - INFO - Loading query analyzer...
+2025-09-21 15:23:50,025 - src.research_agent - INFO - Loading vector database...
+2025-09-21 15:23:50,025 - src.vector_database - INFO - Created FAISS index: IndexFlatIP with dimension 384
+2025-09-21 15:23:50,025 - src.vector_database - WARNING - Index file not found: storage\vector_index\faiss_index.bin
+2025-09-21 15:23:50,025 - src.research_agent - INFO - Loaded vector index with 0 vectors
+2025-09-21 15:23:50,025 - src.research_agent - INFO - Loading embedding generator...
+2025-09-21 15:23:50,026 - src.embedding_generator - INFO - Loading model: all-MiniLM-L6-v2
+2025-09-21 15:23:50,026 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-21 15:23:50,026 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-21 15:23:53,852 - src.embedding_generator - INFO - Model loaded successfully. Embedding dimension: 384
+2025-09-21 15:23:53,865 - src.embedding_generator - INFO - Loaded 245 cached embeddings
+2025-09-21 15:23:53,865 - src.embedding_generator - INFO - Loading model: all-MiniLM-L6-v2
+2025-09-21 15:23:53,866 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-21 15:23:53,866 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-21 15:23:59,559 - src.embedding_generator - INFO - Model loaded successfully. Embedding dimension: 384
+2025-09-21 15:23:59,559 - src.embedding_generator - INFO - Loaded 245 cached embeddings
+2025-09-21 15:23:59,559 - src.research_agent - INFO - Setting up retrieval engine...
+2025-09-21 15:23:59,560 - src.research_agent - INFO - Setting up multi-step reasoner...
+2025-09-21 15:23:59,560 - src.research_agent - INFO - Setting up response synthesizer...
+2025-09-21 15:23:59,560 - src.research_agent - INFO - Deep Researcher Agent initialized successfully!
+2025-09-21 15:24:16,494 - src.research_agent - INFO - Starting research for query: 'What are the main cybersecurity threats?'
+2025-09-21 15:24:16,495 - src.query_analyzer - INFO - Query analysis: type=simple_factual, complexity=0.20
+2025-09-21 15:24:16,495 - src.research_agent - INFO - Using direct retrieval approach
+2025-09-21 15:24:16,495 - src.vector_database - WARNING - Index is empty, no results to return
+2025-09-21 15:24:16,495 - src.retrieval_engine - INFO - No results found for query
+2025-09-21 15:24:16,495 - src.research_agent - INFO - Research completed in 0.00s with confidence: 0.30
+2025-09-21 15:24:16,496 - src.query_analyzer - INFO - Query analysis: type=simple_factual, complexity=0.20
+2025-09-21 15:24:16,496 - src.query_analyzer - INFO - Query analysis: type=simple_factual, complexity=0.20
+2025-09-21 15:25:33,976 - src.research_agent - INFO - Starting research for query: 'python deep_researcher/app.py'
+2025-09-21 15:25:33,976 - src.query_analyzer - INFO - Query analysis: type=simple_factual, complexity=0.30
+2025-09-21 15:25:33,976 - src.research_agent - INFO - Using direct retrieval approach
+2025-09-21 15:25:34,021 - src.vector_database - WARNING - Index is empty, no results to return
+2025-09-21 15:25:34,021 - src.retrieval_engine - INFO - No results found for query
+2025-09-21 15:25:34,021 - src.research_agent - INFO - Research completed in 0.04s with confidence: 0.30
+2025-09-21 15:25:34,022 - src.query_analyzer - INFO - Query analysis: type=simple_factual, complexity=0.30
+2025-09-21 15:25:34,023 - src.query_analyzer - INFO - Query analysis: type=simple_factual, complexity=0.30
+2025-09-21 15:25:37,776 - src.research_agent - INFO - Shutting down Research Agent...
+2025-09-21 15:25:37,777 - src.research_agent - INFO - Research Agent shutdown complete
+2025-09-21 15:25:56,096 - src.research_agent - INFO - Initializing Deep Researcher Agent...
+2025-09-21 15:25:56,096 - src.research_agent - INFO - Loading query analyzer...
+2025-09-21 15:25:56,096 - src.research_agent - INFO - Loading vector database...
+2025-09-21 15:25:56,096 - src.vector_database - INFO - Created FAISS index: IndexFlatIP with dimension 384
+2025-09-21 15:25:56,096 - src.vector_database - WARNING - Index file not found: storage\vector_index\faiss_index.bin
+2025-09-21 15:25:56,096 - src.research_agent - INFO - Loaded vector index with 0 vectors
+2025-09-21 15:25:56,096 - src.research_agent - INFO - Loading embedding generator...
+2025-09-21 15:25:56,096 - src.embedding_generator - INFO - Loading model: all-MiniLM-L6-v2
+2025-09-21 15:25:56,097 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-21 15:25:56,097 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-21 15:26:01,607 - src.embedding_generator - INFO - Model loaded successfully. Embedding dimension: 384
+2025-09-21 15:26:01,616 - src.embedding_generator - INFO - Loaded 246 cached embeddings
+2025-09-21 15:26:01,616 - src.embedding_generator - INFO - Loading model: all-MiniLM-L6-v2
+2025-09-21 15:26:01,617 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-21 15:26:01,617 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-21 15:26:06,584 - src.embedding_generator - INFO - Model loaded successfully. Embedding dimension: 384
+2025-09-21 15:26:06,584 - src.embedding_generator - INFO - Loaded 246 cached embeddings
+2025-09-21 15:26:06,584 - src.research_agent - INFO - Setting up retrieval engine...
+2025-09-21 15:26:06,584 - src.research_agent - INFO - Setting up multi-step reasoner...
+2025-09-21 15:26:06,584 - src.research_agent - INFO - Setting up response synthesizer...
+2025-09-21 15:26:06,584 - src.research_agent - INFO - Deep Researcher Agent initialized successfully!
+2025-09-21 15:26:13,218 - src.research_agent - INFO - Starting research for query: 'What are the main cybersecurity threats?'
+2025-09-21 15:26:13,219 - src.query_analyzer - INFO - Query analysis: type=simple_factual, complexity=0.20
+2025-09-21 15:26:13,219 - src.research_agent - INFO - Using direct retrieval approach
+2025-09-21 15:26:13,219 - src.vector_database - WARNING - Index is empty, no results to return
+2025-09-21 15:26:13,219 - src.retrieval_engine - INFO - No results found for query
+2025-09-21 15:26:13,219 - src.research_agent - INFO - Research completed in 0.00s with confidence: 0.30
+2025-09-21 15:26:13,220 - src.query_analyzer - INFO - Query analysis: type=simple_factual, complexity=0.20
+2025-09-21 15:26:13,221 - src.query_analyzer - INFO - Query analysis: type=simple_factual, complexity=0.20
+2025-09-21 15:26:22,568 - src.research_agent - INFO - Shutting down Research Agent...
+2025-09-21 15:26:22,568 - src.research_agent - INFO - Research Agent shutdown complete
+2025-09-21 15:26:37,318 - src.research_agent - INFO - Initializing Deep Researcher Agent...
+2025-09-21 15:26:37,318 - src.research_agent - INFO - Loading query analyzer...
+2025-09-21 15:26:37,318 - src.research_agent - INFO - Loading vector database...
+2025-09-21 15:26:37,318 - src.vector_database - INFO - Created FAISS index: IndexFlatIP with dimension 384
+2025-09-21 15:26:37,319 - src.vector_database - WARNING - Index file not found: storage\vector_index\faiss_index.bin
+2025-09-21 15:26:37,319 - src.research_agent - INFO - Loaded vector index with 0 vectors
+2025-09-21 15:26:37,319 - src.research_agent - INFO - Loading embedding generator...
+2025-09-21 15:26:37,319 - src.embedding_generator - INFO - Loading model: all-MiniLM-L6-v2
+2025-09-21 15:26:37,319 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-21 15:26:37,319 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-21 15:26:41,020 - src.embedding_generator - INFO - Model loaded successfully. Embedding dimension: 384
+2025-09-21 15:26:41,020 - src.embedding_generator - INFO - Loaded 246 cached embeddings
+2025-09-21 15:26:41,020 - src.embedding_generator - INFO - Loading model: all-MiniLM-L6-v2
+2025-09-21 15:26:41,021 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-21 15:26:41,021 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-21 15:26:45,144 - src.embedding_generator - INFO - Model loaded successfully. Embedding dimension: 384
+2025-09-21 15:26:45,145 - src.embedding_generator - INFO - Loaded 246 cached embeddings
+2025-09-21 15:26:45,145 - src.research_agent - INFO - Setting up retrieval engine...
+2025-09-21 15:26:45,145 - src.research_agent - INFO - Setting up multi-step reasoner...
+2025-09-21 15:26:45,145 - src.research_agent - INFO - Setting up response synthesizer...
+2025-09-21 15:26:45,145 - src.research_agent - INFO - Deep Researcher Agent initialized successfully!
+2025-09-21 15:26:56,782 - src.research_agent - INFO - Starting research for query: 'What are the main cybersecurity threats?'
+2025-09-21 15:26:56,783 - src.query_analyzer - INFO - Query analysis: type=simple_factual, complexity=0.20
+2025-09-21 15:26:56,783 - src.research_agent - INFO - Using direct retrieval approach
+2025-09-21 15:26:56,783 - src.vector_database - WARNING - Index is empty, no results to return
+2025-09-21 15:26:56,783 - src.retrieval_engine - INFO - No results found for query
+2025-09-21 15:26:56,783 - src.research_agent - INFO - Research completed in 0.00s with confidence: 0.30
+2025-09-21 15:26:56,784 - src.query_analyzer - INFO - Query analysis: type=simple_factual, complexity=0.20
+2025-09-21 15:26:56,785 - src.query_analyzer - INFO - Query analysis: type=simple_factual, complexity=0.20
+2025-09-21 15:27:20,895 - src.research_agent - INFO - Shutting down Research Agent...
+2025-09-21 15:27:20,895 - src.research_agent - INFO - Research Agent shutdown complete
+2025-09-21 15:30:53,022 - src.research_agent - INFO - Initializing Deep Researcher Agent...
+2025-09-21 15:30:53,022 - src.research_agent - INFO - Loading query analyzer...
+2025-09-21 15:30:53,022 - src.vector_database - INFO - Created FAISS index: IndexFlatIP with dimension 384
+2025-09-21 15:30:53,026 - src.vector_database - INFO - Index loaded from C:\Codes\DeepSeekProjects\Codemate_Kiro\deep_researcher\storage\vector_index. Total vectors: 138
+2025-09-21 15:30:53,026 - src.research_agent - INFO - Loaded vector index with 138 vectors
+2025-09-21 15:30:53,026 - src.research_agent - INFO - Loading embedding generator...
+2025-09-21 15:30:53,026 - src.research_agent - ERROR - Failed to initialize Research Agent: Model 'all-MiniLM-L6-v2' not found locally at 'C:\Codes\DeepSeekProjects\Codemate_Kiro\deep_researcher\storage\models\all-MiniLM-L6-v2'. Please download the model manually using 'from sentence_transformers import SentenceTransformer; SentenceTransformer('<model_name>')' on a machine with internet access, then copy the model folder to this path for offline use.
+2025-09-21 15:30:53,026 - __main__ - ERROR - Fatal error in CLI: Model 'all-MiniLM-L6-v2' not found locally at 'C:\Codes\DeepSeekProjects\Codemate_Kiro\deep_researcher\storage\models\all-MiniLM-L6-v2'. Please download the model manually using 'from sentence_transformers import SentenceTransformer; SentenceTransformer('<model_name>')' on a machine with internet access, then copy the model folder to this path for offline use.
+Traceback (most recent call last):
+  File "C:\Codes\DeepSeekProjects\Codemate_Kiro\deep_researcher\app.py", line 72, in start
+    self.agent = ResearchAgent(
+                 ~~~~~~~~~~~~~^
+        storage_path=self.storage_path,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        enable_transformer=self.enable_transformer
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Codes\DeepSeekProjects\Codemate_Kiro\deep_researcher\src\research_agent.py", line 64, in __init__
+    self._initialize_system()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Codes\DeepSeekProjects\Codemate_Kiro\deep_researcher\src\research_agent.py", line 90, in _initialize_system
+    self.embedding_generator = EmbeddingGenerator(
+                               ~~~~~~~~~~~~~~~~~~^
+        model_name=self.model_name,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        cache_dir=str(self.storage_path / "models")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Codes\DeepSeekProjects\Codemate_Kiro\deep_researcher\src\embedding_generator.py", line 77, in __init__
+    raise FileNotFoundError(
+    ...<2 lines>...
+    )
+FileNotFoundError: Model 'all-MiniLM-L6-v2' not found locally at 'C:\Codes\DeepSeekProjects\Codemate_Kiro\deep_researcher\storage\models\all-MiniLM-L6-v2'. Please download the model manually using 'from sentence_transformers import SentenceTransformer; SentenceTransformer('<model_name>')' on a machine with internet access, then copy the model folder to this path for offline use.
+2025-09-21 15:38:28,567 - src.research_agent - INFO - Initializing Deep Researcher Agent...
+2025-09-21 15:38:28,567 - src.research_agent - INFO - Loading query analyzer...
+2025-09-21 15:38:28,567 - src.vector_database - INFO - Created FAISS index: IndexFlatIP with dimension 384
+2025-09-21 15:38:28,568 - src.vector_database - INFO - Index loaded from C:\Codes\DeepSeekProjects\Codemate_Kiro\deep_researcher\storage\vector_index. Total vectors: 138
+2025-09-21 15:38:28,568 - src.research_agent - INFO - Loaded vector index with 138 vectors
+2025-09-21 15:38:28,568 - src.research_agent - INFO - Loading embedding generator...
+2025-09-21 15:38:28,568 - src.embedding_generator - INFO - Loading model: all-MiniLM-L6-v2
+2025-09-21 15:38:28,569 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-21 15:38:28,569 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-21 15:38:32,294 - src.embedding_generator - INFO - Model loaded successfully. Embedding dimension: 384
+2025-09-21 15:38:32,297 - src.embedding_generator - INFO - Loaded 246 cached embeddings
+2025-09-21 15:38:32,297 - src.embedding_generator - INFO - Loading model: all-MiniLM-L6-v2
+2025-09-21 15:38:32,297 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-21 15:38:32,297 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-21 15:38:36,392 - src.embedding_generator - INFO - Model loaded successfully. Embedding dimension: 384
+2025-09-21 15:38:36,393 - src.embedding_generator - INFO - Loaded 246 cached embeddings
+2025-09-21 15:38:36,393 - src.research_agent - INFO - Setting up retrieval engine...
+2025-09-21 15:38:36,393 - src.research_agent - INFO - Setting up multi-step reasoner...
+2025-09-21 15:38:36,393 - src.research_agent - INFO - Setting up response synthesizer...
+2025-09-21 15:38:36,393 - src.research_agent - INFO - Deep Researcher Agent initialized successfully!
+2025-09-21 15:38:49,723 - src.research_agent - INFO - Starting research for query: 'applications of ai'
+2025-09-21 15:38:49,724 - src.query_analyzer - INFO - Query analysis: type=simple_factual, complexity=0.30
+2025-09-21 15:38:49,724 - src.research_agent - INFO - Using direct retrieval approach
+2025-09-21 15:38:49,726 - src.vector_database - INFO - Found 10 results for query
+2025-09-21 15:38:49,726 - src.retrieval_engine - INFO - Retrieved 5 results for query: 'applications of ai...'
+2025-09-21 15:38:49,726 - src.response_synthesizer - INFO - Synthesizing response for query: 'applications of ai'
+2025-09-21 15:38:49,729 - src.response_synthesizer - INFO - Response synthesis completed with confidence: 0.98
+2025-09-21 15:38:49,729 - src.research_agent - INFO - Research completed in 0.01s with confidence: 0.98
+2025-09-21 15:38:49,730 - src.query_analyzer - INFO - Query analysis: type=simple_factual, complexity=0.30
+2025-09-21 15:38:49,731 - src.query_analyzer - INFO - Query analysis: type=simple_factual, complexity=0.30
+2025-09-21 15:39:14,953 - src.research_agent - INFO - Starting research for query: 'what is cyber security'
+2025-09-21 15:39:14,953 - src.query_analyzer - INFO - Query analysis: type=simple_factual, complexity=0.20
+2025-09-21 15:39:14,954 - src.research_agent - INFO - Using direct retrieval approach
+2025-09-21 15:39:14,978 - src.vector_database - INFO - Found 10 results for query
+2025-09-21 15:39:14,978 - src.retrieval_engine - INFO - Retrieved 5 results for query: 'what is cyber security...'
+2025-09-21 15:39:14,978 - src.response_synthesizer - INFO - Synthesizing response for query: 'what is cyber security'
+2025-09-21 15:39:14,979 - src.response_synthesizer - INFO - Response synthesis completed with confidence: 0.84
+2025-09-21 15:39:14,979 - src.research_agent - INFO - Research completed in 0.03s with confidence: 0.84
+2025-09-21 15:39:14,981 - src.query_analyzer - INFO - Query analysis: type=simple_factual, complexity=0.20
+2025-09-21 15:39:14,981 - src.query_analyzer - INFO - Query analysis: type=simple_factual, complexity=0.20
+2025-09-21 15:39:39,570 - src.research_agent - INFO - Starting research for query: 'benifits of renewable energy'
+2025-09-21 15:39:39,570 - src.query_analyzer - INFO - Query analysis: type=simple_factual, complexity=0.30
+2025-09-21 15:39:39,570 - src.research_agent - INFO - Using direct retrieval approach
+2025-09-21 15:39:39,582 - src.vector_database - INFO - Found 10 results for query
+2025-09-21 15:39:39,582 - src.retrieval_engine - INFO - Retrieved 5 results for query: 'benifits of renewable energy...'
+2025-09-21 15:39:39,582 - src.response_synthesizer - INFO - Synthesizing response for query: 'benifits of renewable energy'
+2025-09-21 15:39:39,583 - src.response_synthesizer - INFO - Response synthesis completed with confidence: 0.99
+2025-09-21 15:39:39,583 - src.research_agent - INFO - Research completed in 0.01s with confidence: 0.99
+2025-09-21 15:39:39,584 - src.query_analyzer - INFO - Query analysis: type=simple_factual, complexity=0.30
+2025-09-21 15:39:39,584 - src.query_analyzer - INFO - Query analysis: type=simple_factual, complexity=0.30
+2025-09-21 15:42:03,385 - src.research_agent - INFO - Shutting down Research Agent...
+2025-09-21 15:42:03,385 - src.research_agent - INFO - Research Agent shutdown complete
+2025-09-21 15:42:18,123 - src.research_agent - INFO - Initializing Deep Researcher Agent...
+2025-09-21 15:42:18,123 - src.research_agent - INFO - Loading query analyzer...
+2025-09-21 15:42:18,124 - src.vector_database - INFO - Created FAISS index: IndexFlatIP with dimension 384
+2025-09-21 15:42:18,125 - src.vector_database - INFO - Index loaded from C:\Codes\DeepSeekProjects\Codemate_Kiro\deep_researcher\storage\vector_index. Total vectors: 138
+2025-09-21 15:42:18,125 - src.research_agent - INFO - Loaded vector index with 138 vectors
+2025-09-21 15:42:18,125 - src.research_agent - INFO - Loading embedding generator...
+2025-09-21 15:42:18,125 - src.embedding_generator - INFO - Loading model: all-MiniLM-L6-v2
+2025-09-21 15:42:18,126 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-21 15:42:18,126 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-21 15:42:24,072 - src.embedding_generator - INFO - Model loaded successfully. Embedding dimension: 384
+2025-09-21 15:42:24,082 - src.embedding_generator - INFO - Loaded 248 cached embeddings
+2025-09-21 15:42:24,082 - src.embedding_generator - INFO - Loading model: all-MiniLM-L6-v2
+2025-09-21 15:42:24,083 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-21 15:42:24,083 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-21 15:42:28,198 - src.embedding_generator - INFO - Model loaded successfully. Embedding dimension: 384
+2025-09-21 15:42:28,199 - src.embedding_generator - INFO - Loaded 248 cached embeddings
+2025-09-21 15:42:28,199 - src.research_agent - INFO - Setting up retrieval engine...
+2025-09-21 15:42:28,199 - src.research_agent - INFO - Setting up multi-step reasoner...
+2025-09-21 15:42:28,199 - src.research_agent - INFO - Loading local transformer model...
+2025-09-21 15:42:28,199 - src.research_agent - WARNING - Failed to load transformer model: Transformer model 'distilgpt2' not found locally at 'C:\Codes\DeepSeekProjects\Codemate_Kiro\deep_researcher\storage\models\transformers\distilgpt2'. Please download the model manually using 'from transformers import AutoModelForCausalLM, AutoTokenizer; AutoModelForCausalLM.from_pretrained(<model_name>); AutoTokenizer.from_pretrained(<model_name>)' on a machine with internet access, then copy the model folder to this path for offline use.
+2025-09-21 15:42:28,199 - src.research_agent - INFO - Setting up response synthesizer...
+2025-09-21 15:42:28,200 - src.research_agent - INFO - Deep Researcher Agent initialized successfully!
+2025-09-21 15:42:50,373 - src.research_agent - INFO - Starting research for query: 'applications of ai'
+2025-09-21 15:42:50,374 - src.query_analyzer - INFO - Query analysis: type=simple_factual, complexity=0.30
+2025-09-21 15:42:50,374 - src.research_agent - INFO - Using direct retrieval approach
+2025-09-21 15:42:50,374 - src.vector_database - INFO - Found 10 results for query
+2025-09-21 15:42:50,374 - src.retrieval_engine - INFO - Retrieved 5 results for query: 'applications of ai...'
+2025-09-21 15:42:50,374 - src.response_synthesizer - INFO - Synthesizing response for query: 'applications of ai'
+2025-09-21 15:42:50,377 - src.response_synthesizer - INFO - Response synthesis completed with confidence: 0.98
+2025-09-21 15:42:50,377 - src.research_agent - INFO - Research completed in 0.00s with confidence: 0.98
+2025-09-21 15:42:50,378 - src.query_analyzer - INFO - Query analysis: type=simple_factual, complexity=0.30
+2025-09-21 15:42:50,378 - src.query_analyzer - INFO - Query analysis: type=simple_factual, complexity=0.30
+2025-09-21 15:43:02,386 - src.research_agent - INFO - Starting research for query: 'what is cyber security'
+2025-09-21 15:43:02,386 - src.query_analyzer - INFO - Query analysis: type=simple_factual, complexity=0.20
+2025-09-21 15:43:02,386 - src.research_agent - INFO - Using direct retrieval approach
+2025-09-21 15:43:02,387 - src.vector_database - INFO - Found 10 results for query
+2025-09-21 15:43:02,387 - src.retrieval_engine - INFO - Retrieved 5 results for query: 'what is cyber security...'
+2025-09-21 15:43:02,387 - src.response_synthesizer - INFO - Synthesizing response for query: 'what is cyber security'
+2025-09-21 15:43:02,388 - src.response_synthesizer - INFO - Response synthesis completed with confidence: 0.84
+2025-09-21 15:43:02,388 - src.research_agent - INFO - Research completed in 0.00s with confidence: 0.84
+2025-09-21 15:43:02,389 - src.query_analyzer - INFO - Query analysis: type=simple_factual, complexity=0.20
+2025-09-21 15:43:02,390 - src.query_analyzer - INFO - Query analysis: type=simple_factual, complexity=0.20
+2025-09-21 15:43:20,812 - src.research_agent - INFO - Starting research for query: 'What are the challenges with cyber security?'
+2025-09-21 15:43:20,813 - src.query_analyzer - INFO - Query analysis: type=simple_factual, complexity=0.20
+2025-09-21 15:43:20,813 - src.research_agent - INFO - Using direct retrieval approach
+2025-09-21 15:43:20,840 - src.vector_database - INFO - Found 10 results for query
+2025-09-21 15:43:20,840 - src.retrieval_engine - INFO - Retrieved 5 results for query: 'What are the challenges with cyber security?...'
+2025-09-21 15:43:20,840 - src.response_synthesizer - INFO - Synthesizing response for query: 'What are the challenges with cyber security?'
+2025-09-21 15:43:20,841 - src.response_synthesizer - INFO - Response synthesis completed with confidence: 0.90
+2025-09-21 15:43:20,841 - src.research_agent - INFO - Research completed in 0.03s with confidence: 0.90
+2025-09-21 15:43:20,843 - src.query_analyzer - INFO - Query analysis: type=simple_factual, complexity=0.20
+2025-09-21 15:43:20,843 - src.query_analyzer - INFO - Query analysis: type=simple_factual, complexity=0.20
+2025-09-21 15:44:44,489 - src.research_agent - INFO - Shutting down Research Agent...
+2025-09-21 15:44:44,489 - src.research_agent - INFO - Research Agent shutdown complete
